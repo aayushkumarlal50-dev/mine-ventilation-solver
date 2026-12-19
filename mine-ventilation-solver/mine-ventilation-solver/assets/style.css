@@ -1,0 +1,52 @@
+:root{--ink:#132f39;--muted:#5d737e;--line:#dce5e7;--forest:#006e59}
+[data-testid="stAppViewContainer"]{background:#f4f7f8}
+[data-testid="stSidebar"]{border-right:1px solid var(--line);background:white}
+[data-testid="stSidebar"] [data-testid="stSidebarUserContent"]{padding:0.1rem 0.2rem 2rem}
+[data-testid="stSidebarHeader"]{height:2.6rem}
+[data-testid="stHeader"]{background:transparent}
+[data-testid="stMainBlockContainer"]{padding:3.4rem 3.2vw 4rem;max-width:1550px}
+[data-testid="stSidebar"] [data-testid="stVerticalBlock"]{gap:.68rem}
+[data-testid="stSidebar"] [data-baseweb="select"]>div,[data-testid="stSidebar"] [data-testid="stNumberInputContainer"]{background:#f3f7f8;border:1px solid #e1e9eb}
+[data-testid="stSidebar"] hr{margin:.55rem 0}
+[data-testid="stSidebar"] label p{font-size:14px;font-weight:500}
+[data-testid="stSidebar"] [data-testid="stSlider"]{padding-bottom:.2rem}
+[data-testid="stSliderTickBar"]{font-size:12px}
+[data-testid="stTabs"] [role=tablist]{gap:1.8rem;border-color:var(--line)}
+[data-testid="stTabs"] [role=tab] p{font-weight:600;font-size:15px}
+[data-testid="stTabs"] [role=tabpanel]{padding-top:1.15rem}
+[data-testid="stVerticalBlockBorderWrapper"]{border-color:var(--line)}
+div[class*="st-key-panel_"]{border:1px solid var(--line);background:white;padding:19px 20px 18px;border-radius:14px}
+div[class*="st-key-panel_"] .stElementContainer:empty{display:none}
+.mv-brand,.mv-top,.mv-row,.mv-kpis,.mv-legend{display:flex;align-items:center}
+.mv-brand{gap:11px;margin-bottom:14px}
+.mv-brand strong{font-size:25px;color:var(--ink);letter-spacing:-1px}
+.mv-brand small{display:block;font-size:12px;color:#607580;margin-top:-2px}
+.mv-cap{font-size:11px;line-height:1.4;letter-spacing:1.45px;font-weight:700;color:var(--muted);margin:2px 0 1px;text-transform:uppercase}
+.mv-top{justify-content:space-between;gap:12px;flex-wrap:wrap}
+.mv-title{font-weight:700;letter-spacing:-1.3px;font-size:clamp(26px,2.5vw,39px);line-height:1.16;margin:5px 0;color:var(--ink);overflow-wrap:anywhere}
+.mv-sub{font-size:14px;color:var(--muted);line-height:1.5}
+.mv-pill{display:inline-flex;align-items:center;gap:7px;white-space:nowrap;border-radius:20px;font-size:13px;font-weight:600;background:#dcf3eb;color:#09664f;padding:6px 12px}
+.mv-dot{width:7px;height:7px;border-radius:50%;background:currentColor}
+.mv-pill.bad{color:#a73b28;background:#fcebe6}
+.mv-kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin:5px 0 6px}
+.mv-metric{background:white;border:1px solid var(--line);min-width:0;padding:17px 19px 15px;border-radius:14px}
+.mv-metric .num{font-size:clamp(23px,2.2vw,34px);font-weight:650;line-height:1.22;letter-spacing:-.9px;color:var(--ink);margin:7px 0 5px;font-variant-numeric:tabular-nums}
+.mv-metric .unit,.mv-small{font-size:13px;font-weight:400;letter-spacing:0;color:var(--muted)}
+.mv-metric:first-child{background:#123c42;border-color:#123c42}
+.mv-metric:first-child .num{color:white}
+.mv-metric:first-child .unit,.mv-metric:first-child .mv-small,.mv-metric:first-child .mv-sub{color:#c1e4de}
+.mv-h{font-weight:650;color:var(--ink);font-size:18px;letter-spacing:-.4px;line-height:1.25}
+.mv-row{justify-content:space-between;gap:12px;flex-wrap:wrap}
+.mv-check{padding:15px 0 17px;border-bottom:1px solid #e2eaec}
+.mv-check:last-child{border:0;padding-bottom:6px}
+.mv-check strong{font-size:15px}
+.mv-check b{font-size:21px;letter-spacing:-.45px;font-weight:600}
+.mv-track{height:7px;border-radius:4px;position:relative;background:#e3eaed;margin:12px 0 9px}
+.mv-track span{display:block;height:100%;border-radius:4px}
+.mv-track i{position:absolute;top:-3px;height:13px;border-left:2px solid #17343d}
+.mv-legend{gap:15px;font-size:12px;color:var(--muted);flex-wrap:wrap}
+.mv-legend span{display:flex;align-items:center;gap:5px}
+.mv-legend i{height:7px;width:14px;border-radius:2px}
+.mv-caption{font-size:12px;color:#607680;line-height:1.55}
+@media(max-width:1050px){.mv-kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.mv-metric{padding:12px}.mv-metric .num{font-size:25px}}
+@media(max-width:720px){[data-testid="stMainBlockContainer"]{padding:4rem 1rem 2rem}.mv-kpis{gap:7px}.mv-metric .num{font-size:21px}.mv-small,.mv-sub{font-size:12px}.mv-title{font-size:27px}[data-testid="stTabs"] [role=tablist]{gap:1rem}div[class*="st-key-panel_"]{padding:14px 12px}}

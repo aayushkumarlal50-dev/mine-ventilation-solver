@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "name": "Parallel airways",
+  "positions": {"Surface":[0,0],"Split":[2,1],"Merge":[5,1]},
+  "fan": {"edge":"F","a":500,"efficiency":0.8},
+  "airways": [
+    {"id":"IN","start":"Surface","end":"Split","resistance":0.2,"area":12},
+    {"id":"L","start":"Split","end":"Merge","resistance":0.9,"area":8},
+    {"id":"H","start":"Split","end":"Merge","resistance":3.6,"area":8},
+    {"id":"F","start":"Merge","end":"Surface","resistance":0.2,"area":12}
+  ]
+}

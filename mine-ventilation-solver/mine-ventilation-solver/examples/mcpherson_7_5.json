@@ -1,0 +1,18 @@
+{
+  "version":1,
+  "name":"McPherson · Figure 7.5",
+  "positions":{"Surface":[3,0],"L":[0,1.6],"A":[2,1.6],"B":[4,1.6],"R":[6,1.6],"U":[2,3.4],"V":[4,3.4]},
+  "fan":{"edge":"5","a":2000,"efficiency":0.75},
+  "airways":[
+    {"id":"1","start":"Surface","end":"L","resistance":0.10},
+    {"id":"2","start":"L","end":"A","resistance":0.20},
+    {"id":"3","start":"A","end":"B","resistance":0.05,"regulator_R":11.4},
+    {"id":"4","start":"B","end":"R","resistance":0.30},
+    {"id":"5","start":"R","end":"Surface","resistance":0.15},
+    {"id":"6","start":"L","end":"U","resistance":0.25},
+    {"id":"7","start":"A","end":"U","resistance":0.60},
+    {"id":"8","start":"V","end":"B","resistance":0.12},
+    {"id":"9","start":"V","end":"R","resistance":0.90},
+    {"id":"10","start":"U","end":"V","resistance":0.8}
+  ]
+}

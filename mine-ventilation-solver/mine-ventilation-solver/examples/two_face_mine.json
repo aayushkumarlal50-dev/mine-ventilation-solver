@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "name": "Two-face mine",
+  "positions": {"Surface":[0,0],"Split":[1.4,0],"Face A":[3,1],"Face B":[3,-1],"Merge":[4.6,0]},
+  "fan": {"edge":"R1","a":1200,"c":-0.20,"q_max":60,"efficiency":0.75},
+  "airways": [
+    {"id":"I1","start":"Surface","end":"Split","resistance":0.10,"area":14},
+    {"id":"A1","start":"Split","end":"Face A","resistance":0.20,"area":9,"min_flow":18},
+    {"id":"A2","start":"Face A","end":"Merge","resistance":0.30,"area":9},
+    {"id":"B1","start":"Split","end":"Face B","resistance":0.40,"area":8,"min_flow":16},
+    {"id":"B2","start":"Face B","end":"Merge","resistance":0.60,"area":8},
+    {"id":"R1","start":"Merge","end":"Surface","resistance":0.20,"area":14}
+  ]
+}
